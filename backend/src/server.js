@@ -3,10 +3,10 @@ import cors from 'cors'
 import http from 'http'
 import { Server } from 'socket.io'
 import dotenv from 'dotenv'
-import wordRoutes from './src/routes/wordRoutes.js'
-import leaderboardRoutes from './src/routes/leaderboardRoutes.js'
-import roomRoutes from './src/routes/roomRoutes.js'
-import { initializeSocket } from './src/utils/socketManager.js'
+import wordRoutes from './routes/wordRoutes.js'
+import leaderboardRoutes from './routes/leaderboardRoutes.js'
+import roomRoutes from './routes/roomRoutes.js'
+import { initializeSocket } from './utils/socketManager.js'
 
 dotenv.config()
 

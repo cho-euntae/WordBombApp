@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { DIFFICULTY } from '../utils/gameConfig'
 
-export default function HomePage({ onStartGame }) {
+export default function HomePage({ onStartGame, onBack }) {
   const container = {
     hidden: { opacity: 0, y: 20 },
     show: {
@@ -27,8 +27,18 @@ export default function HomePage({ onStartGame }) {
       animate="show"
     >
       <div className="w-full max-w-md">
+        {onBack && (
+          <motion.button
+            onClick={onBack}
+            className="text-sm text-dark-sub hover:text-dark-text transition mb-4"
+            variants={item}
+          >
+            ← 메뉴
+          </motion.button>
+        )}
         {/* Header */}
         <motion.div className="text-center mb-8" variants={item}>
+
           <motion.div
             className="text-8xl mb-2"
             animate={{ y: [0, -12, 0], rotate: [-5, 5, -5] }}
